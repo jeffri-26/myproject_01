@@ -1,4 +1,4 @@
-import streanlit as st
+import streamlit as st
 from streamlit_option_menu import option_menu
 st.tittle("my live application")
 data=option_menu(
